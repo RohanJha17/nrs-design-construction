@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <defs>
+    <linearGradient id="nrsGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6E095" />
+      <stop offset="55%" stop-color="#D4AF63" />
+      <stop offset="100%" stop-color="#9A7B3A" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded Charcoal Badge with Gold Border -->
+  <rect x="1.5" y="1.5" width="29" height="29" rx="7" fill="#171A1E" stroke="url(#nrsGold)" stroke-width="2" />
+
+  <!-- Bold Architectural Roofline -->
+  <path
+    d="M6.5 15 L16 7 L25.5 15"
+    fill="none"
+    stroke="url(#nrsGold)"
+    stroke-width="2.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Solid Gold Modern House / Building Silhouette -->
+  <path
+    d="M9.5 15.5 L16 10.2 L22.5 15.5 V24.5 H18 V18.5 H14 V24.5 H9.5 Z"
+    fill="url(#nrsGold)"
+  />
+
+  <!-- Crisp Accent Window / Pillar Detail -->
+  <rect x="14.7" y="13.2" width="2.6" height="2.4" rx="0.5" fill="#171A1E" />
+</svg>

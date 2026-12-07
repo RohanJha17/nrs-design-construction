@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #171A1E;
+  --color-secondary: #292E34;
+  --color-accent: #C6A15B;
+  --color-accent-light: #E8C86B;
+  --color-accent-dark: #9A7B3A;
+  --color-surface: #F5F3EE;
+  --color-surface-alt: #EDEAE3;
+
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #C6A15B #171A1E;
+  }
+}
+
+/* Custom Charcoal & Champagne Gold Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #171A1E;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #E8C86B, #C6A15B, #9A7B3A);
+  border-radius: 9999px;
+  border: 2px solid #171A1E;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #E8C86B;
+}
+
+.text-gold-metallic {
+  background: linear-gradient(
+    110deg,
+    #9a7b3a 0%,
+    #e8c86b 38%,
+    #c6a15b 62%,
+    #f5e0a3 82%,
+    #9a7b3a 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@keyframes whatsapp-breathe {
+  0%, 100% {
+    box-shadow: 0 0 12px 2px rgba(37, 211, 102, 0.35);
+  }
+  50% {
+    box-shadow: 0 0 28px 8px rgba(37, 211, 102, 0.75);
+  }
+}
+
+.animate-whatsapp-glow {
+  animation: whatsapp-breathe 2.2s ease-in-out infinite;
+}
+
+@keyframes call-breathe {
+  0%, 100% {
+    box-shadow: 0 0 12px 2px rgba(198, 161, 91, 0.35);
+  }
+  50% {
+    box-shadow: 0 0 28px 8px rgba(198, 161, 91, 0.75);
+  }
+}
+
+.animate-call-glow {
+  animation: call-breathe 2.2s ease-in-out infinite;
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 28s linear infinite;
+}
+
+@keyframes marquee-ltr {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+.animate-marquee-ltr {
+  display: flex;
+  width: max-content;
+  animation: marquee-ltr 38s linear infinite;
+}
+
+.pause-on-hover:hover {
+  animation-play-state: paused !important;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom Charcoal & Champagne Gold Toastify Theme */
+.Toastify__toast {
+  background: #171A1E !important;
+  color: #F5F3EE !important;
+  border: 1px solid rgba(198, 161, 91, 0.4) !important;
+  border-radius: 1rem !important;
+  box-shadow: 0 20px 45px -12px rgba(0, 0, 0, 0.55) !important;
+  font-family: var(--font-sans) !important;
+  padding: 14px 16px !important;
+}
+
+.Toastify__progress-bar--success {
+  background: linear-gradient(90deg, #E8C86B, #C6A15B, #9A7B3A) !important;
+}
+
+.Toastify__close-button {
+  color: rgba(245, 243, 238, 0.6) !important;
+}
+
+.Toastify__close-button:hover {
+  color: #E8C86B !important;
+}
