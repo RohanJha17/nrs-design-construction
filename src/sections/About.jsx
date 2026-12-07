@@ -132,14 +132,18 @@ export default function About() {
 
             {/* Trust Factors Grid */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
-              {ABOUT_DATA.trustFactors.map((factor) => (
-                <div
+              {ABOUT_DATA.trustFactors.map((factor, idx) => (
+                <motion.div
                   key={factor}
+                  initial={{ opacity: 0, y: 28 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, amount: 0.15 }}
+                  transition={{ duration: 0.7, delay: idx * 0.12, ease: [0.22, 1, 0.36, 1] }}
                   className="flex items-center gap-2.5 bg-white/80 border border-primary/10 hover:border-accent/70 hover:shadow-[0_8px_22px_-6px_rgba(198,161,91,0.32)] transition-all duration-300 rounded-lg px-3.5 py-2.5"
                 >
                   <ShieldCheck className="w-4 h-4 text-accent shrink-0" />
                   <span className="text-xs font-semibold text-primary">{factor}</span>
-                </div>
+                </motion.div>
               ))}
             </div>
 

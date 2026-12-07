@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight, CheckCircle2, Sparkles } from 'lucide-react';
 import AnimatedCounter from '../components/AnimatedCounter';
 import { getWhatsAppUrl, HERO_STATS } from '../data/company';
 
@@ -56,13 +56,17 @@ export default function Hero() {
           transition={{ duration: 0.65, ease: 'easeOut' }}
           className="max-w-3xl"
         >
-          <span className="font-mono inline-flex items-center gap-2 bg-accent/15 border border-accent/30 px-4 py-1.5 rounded-full text-accent text-[11px] font-medium uppercase tracking-[0.14em] mb-4">
+          <motion.span
+            animate={{ y: [0, -5, 0] }}
+            transition={{ duration: 3.5, repeat: Infinity, ease: 'easeInOut' }}
+            className="font-mono inline-flex items-center gap-2 bg-accent/15 border border-accent/30 px-4 py-1.5 rounded-full text-accent text-[11px] font-medium uppercase tracking-[0.14em] mb-4"
+          >
             <span className="relative flex items-center justify-center w-3.5 h-3.5">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent opacity-75" />
-              <span className="relative leading-none">✦</span>
+              <Sparkles className="relative w-3.5 h-3.5 text-accent" />
             </span>
             Architecture &amp; Civil Engineering
-          </span>
+          </motion.span>
 
           <h1 className="font-sans text-4xl sm:text-5xl lg:text-[4.15rem] font-extrabold uppercase tracking-tight text-surface leading-[1.06]">
             Designed With Vision.
@@ -128,8 +132,22 @@ export default function Hero() {
             </a>
           </div>
 
+          {/* Trust Micro-Badges */}
+          <div className="flex flex-wrap items-center justify-center sm:justify-start gap-x-5 gap-y-2 mt-8">
+            {[
+              'Free Site Consultation',
+              'Transparent Stage-Wise Billing',
+              'On-Time Handover',
+            ].map((item) => (
+              <div key={item} className="inline-flex items-center gap-1.5 text-[11px] sm:text-xs text-surface/75 font-medium">
+                <CheckCircle2 className="w-3.5 h-3.5 text-accent shrink-0" />
+                <span>{item}</span>
+              </div>
+            ))}
+          </div>
+
           {/* Trust Stats */}
-          <div className="flex flex-wrap justify-center sm:justify-start gap-8 sm:gap-12 mt-10 pt-6 border-t border-surface/15 text-center sm:text-left">
+          <div className="flex flex-wrap justify-center sm:justify-start gap-8 sm:gap-12 mt-3.5 pt-6 border-t border-surface/15 text-center sm:text-left">
             {HERO_STATS.map((stat) => (
               <div key={stat.label}>
                 <div className="text-2xl sm:text-3xl font-extrabold text-accent">
@@ -139,6 +157,59 @@ export default function Hero() {
               </div>
             ))}
           </div>
+        </motion.div>
+      </div>
+
+      {/* Right-Side Floating Stat Cards (Desktop) */}
+      <div className="hidden lg:flex flex-col items-end gap-4 absolute right-36 xl:right-48 bottom-20 z-10">
+        {/* Card 1 */}
+        <motion.div
+          initial={{ opacity: 0, scale: 0.82, y: 18 }}
+          animate={{ opacity: 1, scale: 1, y: 0 }}
+          transition={{ duration: 0.5, delay: 2.0, ease: 'easeOut' }}
+          className="mr-16"
+        >
+          <motion.div
+            animate={{ y: [0, -6, 0] }}
+            transition={{ duration: 4.0, repeat: Infinity, ease: 'easeInOut' }}
+            className="bg-transparent border border-surface/20 hover:border-accent/50 rounded-lg px-4 py-3 transition-colors"
+          >
+            <div className="text-xl font-extrabold text-accent leading-none">50+</div>
+            <div className="text-[11px] text-surface/75 font-medium mt-1">Projects Delivered</div>
+          </motion.div>
+        </motion.div>
+
+        {/* Card 2 */}
+        <motion.div
+          initial={{ opacity: 0, scale: 0.82, y: 18 }}
+          animate={{ opacity: 1, scale: 1, y: 0 }}
+          transition={{ duration: 0.5, delay: 2.2, ease: 'easeOut' }}
+        >
+          <motion.div
+            animate={{ y: [0, -6, 0] }}
+            transition={{ duration: 4.5, repeat: Infinity, ease: 'easeInOut', delay: 0.5 }}
+            className="bg-transparent border border-surface/20 hover:border-accent/50 rounded-lg px-4 py-3 transition-colors"
+          >
+            <div className="text-xl font-extrabold text-accent leading-none">45+</div>
+            <div className="text-[11px] text-surface/75 font-medium mt-1">Happy Clients</div>
+          </motion.div>
+        </motion.div>
+
+        {/* Card 3 */}
+        <motion.div
+          initial={{ opacity: 0, scale: 0.82, y: 18 }}
+          animate={{ opacity: 1, scale: 1, y: 0 }}
+          transition={{ duration: 0.5, delay: 2.4, ease: 'easeOut' }}
+          className="mr-10"
+        >
+          <motion.div
+            animate={{ y: [0, -6, 0] }}
+            transition={{ duration: 5.0, repeat: Infinity, ease: 'easeInOut', delay: 1.0 }}
+            className="bg-transparent border border-surface/20 hover:border-accent/50 rounded-lg px-4 py-3 transition-colors"
+          >
+            <div className="text-xl font-extrabold text-accent leading-none">99%</div>
+            <div className="text-[11px] text-surface/75 font-medium mt-1">Client Satisfaction</div>
+          </motion.div>
         </motion.div>
       </div>
     </section>

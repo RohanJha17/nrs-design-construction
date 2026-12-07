@@ -39,7 +39,7 @@ export const NAV_LINKS = [
 export const HERO_STATS = [
   { value: '8+', label: 'Years Experience' },
   { value: '50+', label: 'Projects Completed' },
-  { value: '100%', label: 'Client Satisfaction' },
+  { value: '99%', label: 'Client Satisfaction' },
 ];
 
 export const ABOUT_DATA = {

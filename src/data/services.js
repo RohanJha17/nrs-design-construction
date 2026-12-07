@@ -1,6 +1,15 @@
 export const EXPERTISE_ITEMS = [
   {
     number: '01',
+    tag: 'TURNKEY BUILD',
+    icon: 'Building2',
+    title: 'Turnkey Construction',
+    description:
+      'End-to-end homes, duplexes, commercial & hospital structures, remodeling, and building extensions with ISI materials.',
+    highlights: ['Homes & Commercial', 'Hospital & Institutional', 'Remodeling & Extensions'],
+  },
+  {
+    number: '02',
     tag: 'VASTU ALIGNED',
     icon: 'SunMedium',
     title: 'Vastu Planning',
@@ -9,7 +18,7 @@ export const EXPERTISE_ITEMS = [
     highlights: ['Kitchen & Bedroom Vastu', 'Staircase & Septic Tank', 'Natural Ventilation'],
   },
   {
-    number: '02',
+    number: '03',
     tag: '2D / 3D VISUALIZATION',
     icon: 'Compass',
     title: 'Architectural & 3D Design',
@@ -18,22 +27,13 @@ export const EXPERTISE_ITEMS = [
     highlights: ['2D Floor Blueprints', 'Realistic 3D Elevation', 'Space Optimization'],
   },
   {
-    number: '03',
+    number: '04',
     tag: 'ON-SITE QUALITY',
     icon: 'HardHat',
     title: 'Civil Engineering',
     description:
       'Dedicated on-site civil engineer inspections at every milestone—from soil & foundation to RCC roof slab casting.',
     highlights: ['Structural Layout', 'RCC & Steel Checks', 'Roof Slab Casting'],
-  },
-  {
-    number: '04',
-    tag: 'TURNKEY BUILD',
-    icon: 'Building2',
-    title: 'Turnkey Construction',
-    description:
-      'End-to-end homes, duplexes, commercial & hospital structures, remodeling, and building extensions with ISI materials.',
-    highlights: ['Homes & Commercial', 'Hospital & Institutional', 'Remodeling & Extensions'],
   },
 ];
 

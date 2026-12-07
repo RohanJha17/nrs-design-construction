@@ -187,9 +187,9 @@ export default function Contact() {
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-3.5">
               <a
                 href={`tel:${COMPANY_INFO.phone.replace(/\s+/g, '')}`}
-                className="group flex items-center gap-3.5 bg-white rounded-xl p-4 border border-primary/10 hover:border-accent/65 hover:shadow-[0_10px_28px_-8px_rgba(198,161,91,0.3)] transition-all duration-300"
+                className="group flex items-center gap-3.5 bg-white rounded-xl p-4 border border-primary/10 hover:border-accent/65 hover:-translate-y-0.5 active:scale-[0.99] hover:shadow-[0_10px_28px_-8px_rgba(198,161,91,0.3)] transition-all duration-300"
               >
-                <div className="w-10 h-10 rounded-lg bg-primary text-accent flex items-center justify-center shrink-0 group-hover:bg-accent group-hover:text-primary transition-colors">
+                <div className="w-10 h-10 rounded-lg bg-primary text-accent flex items-center justify-center shrink-0 group-hover:bg-accent group-hover:text-primary group-hover:scale-105 transition-all duration-300">
                   <Phone className="w-4 h-4" />
                 </div>
                 <div>
@@ -202,9 +202,9 @@ export default function Contact() {
 
               <a
                 href={`mailto:${COMPANY_INFO.email}`}
-                className="group flex items-center gap-3.5 bg-white rounded-xl p-4 border border-primary/10 hover:border-accent/65 hover:shadow-[0_10px_28px_-8px_rgba(198,161,91,0.3)] transition-all duration-300"
+                className="group flex items-center gap-3.5 bg-white rounded-xl p-4 border border-primary/10 hover:border-accent/65 hover:-translate-y-0.5 active:scale-[0.99] hover:shadow-[0_10px_28px_-8px_rgba(198,161,91,0.3)] transition-all duration-300"
               >
-                <div className="w-10 h-10 rounded-lg bg-primary text-accent flex items-center justify-center shrink-0 group-hover:bg-accent group-hover:text-primary transition-colors">
+                <div className="w-10 h-10 rounded-lg bg-primary text-accent flex items-center justify-center shrink-0 group-hover:bg-accent group-hover:text-primary group-hover:scale-105 transition-all duration-300">
                   <Mail className="w-4 h-4" />
                 </div>
                 <div className="min-w-0">
